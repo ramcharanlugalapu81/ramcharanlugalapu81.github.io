@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ram Charan Lugalapu — Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Ram Charan Lugalapu — CSE undergraduate at SRM, Full-Stack Developer & Machine Learning enthusiast. Builder of WillGuard and DineDirect. Intermediate 94.1%.">
+  <meta name="theme-color" content="#0a0f1c">
+  <meta property="og:title" content="Ram Charan Lugalapu — Portfolio">
+  <meta property="og:description" content="Full-Stack Developer // ML Enthusiast // CSE @ SRM Institute of Science and Technology">
+  <meta property="og:image" content="https://github.com/ramcharanlugalapu81.png?size=460">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%23f5a53c'/%3E%3Ccircle cx='32' cy='32' r='21' fill='%230a0f1c'/%3E%3Ctext x='32' y='42' font-size='24' font-weight='bold' fill='%23f5a53c' text-anchor='middle' font-family='monospace'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= WELCOME / BOOT SCREEN ================= -->
+<div id="boot" role="dialog" aria-label="Loading portfolio">
+  <div class="boot-inner">
+    <svg class="mm-clock" viewBox="0 0 120 120" aria-hidden="true">
+      <circle cx="60" cy="60" r="52" class="mm-face"/>
+      <circle cx="60" cy="60" r="44" class="mm-ring"/>
+      <g class="mm-hand-hour"><line x1="60" y1="60" x2="60" y2="34"/></g>
+      <g class="mm-hand-min"><line x1="60" y1="60" x2="60" y2="24"/></g>
+      <ellipse class="mm-eye" cx="46" cy="52" rx="4.5" ry="7"/>
+      <ellipse class="mm-eye" cx="74" cy="52" rx="4.5" ry="7"/>
+      <path class="mm-smile" d="M48 78 Q60 88 72 78"/>
+    </svg>
+    <p class="boot-kicker">TIME VARIANCE AUTHORITY</p>
+    <h1 class="boot-title">WELCOME<span class="boot-dot">.</span></h1>
+    <p class="boot-status" id="bootStatus">LOADING TIMELINE…</p>
+    <div class="boot-bar"><div class="boot-fill" id="bootFill"></div></div>
+    <p class="boot-pct"><span id="bootPct">0</span>%</p>
+    <button class="boot-skip" id="bootSkip" type="button">ENTER NOW ▸</button>
+  </div>
+</div>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="topbar">
+  <div class="container nav-in">
+    <a class="brand" href="#home" aria-label="Ram Charan — home">
+      <span class="brand-mark">TVA</span>
+      <span class="brand-text">RAM&nbsp;CHARAN<small>LUGALAPU.DEV</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <span class="nav-socials">
+        <a href="https://github.com/ramcharanlugalapu81" target="_blank" rel="noopener" aria-label="GitHub profile"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5Z"/></svg></a>
+        <a href="https://www.linkedin.com/in/ram-charan-lugalapu-01381433a/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.22 8.1h4.56V23H.22zM8.34 8.1h4.37v2.04h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7v8.24h-4.55v-7.3c0-1.74-.03-3.99-2.43-3.99-2.44 0-2.81 1.9-2.81 3.86v7.43H8.34zM23 13.5v9.5h-4.55v-8.87c0-2.12-.08-4.84-2.95-4.84-2.96 0-3.41 2.3-3.41 4.69V23H7.54V8.1h4.37v2.04h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 6.71 3.04 6.71 7z" transform="scale(.96)"/></svg></a>
+      </span>
+    </nav>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- ================= HERO ================= -->
+  <section id="home" class="hero">
+    <div class="hero-glow glow-a" aria-hidden="true"></div>
+    <div class="hero-glow glow-b" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="kicker reveal"><span class="pulse-dot"></span> TVA FILE № 001 // PORTFOLIO LOADED</p>
+        <h1 class="reveal">Hi, I’m<br><span class="name-grad">Ram Charan<br>Lugalapu</span></h1>
+        <p class="typing-line reveal">I build as a <span class="typed" id="typed"></span><span class="caret" aria-hidden="true">|</span></p>
+        <p class="hero-sub reveal">CSE undergraduate at <strong>SRM Institute of Science and Technology</strong> turning ideas into working products — from a 24-hour hackathon financial-safety agent to a full restaurant ordering system.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary" href="#projects">View Projects <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+        </div>
+        <div class="hero-socials reveal">
+          <a href="https://github.com/ramcharanlugalapu81" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5Z"/></svg> GitHub</a>
+          <a href="https://www.linkedin.com/in/ram-charan-lugalapu-01381433a/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.22 8.1h4.56V23H.22zM8.34 8.1h4.37v2.04h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7v8.24h-4.55v-7.3c0-1.74-.03-3.99-2.43-3.99-2.44 0-2.81 1.9-2.81 3.86v7.43H8.34z"/></svg> LinkedIn</a>
+        </div>
+        <dl class="hero-stats reveal">
+          <div><dt><b><span class="counter" data-target="94.1" data-decimals="1">0</span>%</b></dt><dd>Intermediate</dd></div>
+          <div><dt><b><span class="counter" data-target="8.8" data-decimals="1">0</span></b></dt><dd>SRM CGPA</dd></div>
+          <div><dt><b><span class="counter" data-target="24">0</span>h</b></dt><dd>Hackathon Built</dd></div>
+          <div><dt><b><span class="counter" data-target="62">0</span>%</b></dt><dd>NPTEL · ELITE</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-card reveal" aria-hidden="false">
+        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        <div class="avatar-wrap">
+          <svg class="avatar-ring" viewBox="0 0 200 200" aria-hidden="true">
+            <circle cx="100" cy="100" r="92" class="ring-dash"/>
+            <circle cx="100" cy="100" r="78" class="ring-solid"/>
+            <g class="ring-hand"><line x1="100" y1="100" x2="100" y2="42"/></g>
+            <g class="ring-hand2"><line x1="100" y1="100" x2="138" y2="122"/></g>
+          </svg>
+          <span class="avatar-initials" aria-hidden="true">RC</span>
+        </div>
+        <p class="hero-card-name">RAM CHARAN LUGALAPU</p>
+        <p class="hero-card-role">CSE · SRM IST · Class of ’28</p>
+        <div class="hero-card-tags"><span>Full-Stack</span><span>Machine Learning</span><span>Hackathon Builder</span></div>
+        <p class="hero-card-status"><span class="pulse-dot"></span> Open to internships &amp; collaboration</p>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#about" aria-label="Scroll to About">SCROLL<span class="scroll-line"></span></a>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>JAVA ✦ PYTHON ✦ JAVASCRIPT ✦ REACT ✦ NODE.JS ✦ FASTAPI ✦ MYSQL ✦ MACHINE LEARNING ✦ REST APIs ✦ GIT &amp; GITHUB ✦&nbsp;</span>
+      <span>JAVA ✦ PYTHON ✦ JAVASCRIPT ✦ REACT ✦ NODE.JS ✦ FASTAPI ✦ MYSQL ✦ MACHINE LEARNING ✦ REST APIs ✦ GIT &amp; GITHUB ✦&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">01 // ABOUT ME</p>
+        <h2>The developer behind<br>the <span class="accent">timeline</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="panel reveal">
+          <p>I’m a Computer Science undergraduate at <strong>SRM Institute of Science and Technology</strong> who loves taking an idea from a rough sketch to a deployed, working product.</p>
+          <p>My work sits at the intersection of <strong>full-stack web development</strong> and <strong>machine learning</strong> — building fast interfaces with React and JavaScript, reliable backends with Python, Node.js and FastAPI, and intelligent systems that can score risk and react in real time.</p>
+          <p>Highlights so far: shipping <strong>WillGuard</strong> — an AI financial-safety agent — inside the 24-hour <strong>OSSOME HACKS 3.0</strong> hackathon at SRM, and earning an <strong>ELITE</strong> NPTEL certification in Machine Learning from IIT Madras.</p>
+          <div class="about-points">
+            <span>✓ Problem-first engineering</span>
+            <span>✓ Clean, normalized data models</span>
+            <span>✓ Hackathon-tested under pressure</span>
+          </div>
+        </div>
+        <div class="about-side">
+          <div class="mini-card reveal"><b>94.1%</b><span>Intermediate (MPC)<br>Sri Chaitanya Junior College, Vijayawada</span></div>
+          <div class="mini-card reveal"><b>8.80</b><span>CGPA — B.Tech CSE<br>SRM Institute of Science &amp; Technology</span></div>
+          <div class="mini-card reveal"><b>24 hrs</b><span>OSSOME HACKS 3.0<br>GitHub Community SRM · Apr 2026</span></div>
+          <div class="mini-card reveal"><b>ELITE</b><span>NPTEL Machine Learning — 62%<br>IIT Madras · Jul–Oct 2026</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">02 // SKILLS</p>
+        <h2>Tools in my<br><span class="accent">arsenal</span></h2>
+        <p class="section-sub">Hover a card — every skill is backed by a project, a course, or shipped code on GitHub.</p>
+      </div>
+      <div class="skills-grid" id="skillsGrid"><!-- filled by script.js --></div>
+      <p class="skills-note reveal">Also skilled in: OOP · Data Structures &amp; Algorithms · DBMS &amp; Schema Normalization · REST API design · Problem Solving</p>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">03 // PROJECTS</p>
+        <h2>Shipped on<br><span class="accent">GitHub</span></h2>
+        <p class="section-sub">Two full-stack builds — one born in a 24-hour hackathon, one built as a complete DBMS project.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- WillGuard -->
+        <article class="project-card reveal">
+          <div class="project-media media-willguard">
+            <span class="media-mono" aria-hidden="true">WG</span>
+            <img src="https://raw.githubusercontent.com/ramcharanlugalapu81/WillGuard/main/screenshots/dashboard.png" alt="WillGuard dashboard — risk monitoring and system mode" loading="lazy" onerror="this.remove()">
+            <span class="project-badge">Hackathon · OSSOME HACKS 3.0</span>
+          </div>
+          <div class="project-body">
+            <h3>WillGuard — AI Financial Safety Shield</h3>
+            <p>An autonomous safety agent that guards a trader’s family assets. When it detects inactivity, WillGuard progressively pauses and then freezes trading, alerts emergency contacts by email, and lets them restore access with one secure Magic Link.</p>
+            <ul class="feature-list">
+              <li>ArmorClaw 3-zone enforcement: EXECUTE → NOTIFY → FREEZE</li>
+              <li>AI risk scoring (Google Gemini + heuristic fallback) &amp; tone analysis</li>
+              <li>Co-Pilot → Guardian → Lockdown modes with inactivity timers</li>
+              <li>ClawBot terminal — trade with <code>buy 10 AAPL</code></li>
+            </ul>
+            <div class="chips"><span>React + Vite</span><span>Python FastAPI</span><span>SQLite</span><span>Gemini AI</span><span>WebSocket</span><span>Alpaca API</span></div>
+            <div class="project-links">
+              <a class="btn btn-primary btn-sm" href="https://github.com/ramcharanlugalapu81/WillGuard" target="_blank" rel="noopener">View Code →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- DineDirect -->
+        <article class="project-card reveal">
+          <div class="project-media media-dinedirect">
+            <span class="media-mono" aria-hidden="true">DD</span>
+            <img src="https://raw.githubusercontent.com/ramcharanlugalapu81/Dinedirect/main/screenshots/home.png" alt="DineDirect restaurant home page" loading="lazy" onerror="this.remove()">
+            <span class="project-badge">DBMS College Project</span>
+          </div>
+          <div class="project-body">
+            <h3>DineDirect — Restaurant Ordering System</h3>
+            <p>A dark-themed, premium food-ordering website for a single restaurant — from browsing the menu to real-time order tracking and a full admin dashboard for managing orders, menu availability, and sales stats.</p>
+            <ul class="feature-list">
+              <li>Menu with category filters &amp; veg / non-veg toggle</li>
+              <li>Cart, checkout (Cash · UPI · Card · Wallet) &amp; order history</li>
+              <li>Real-time order tracking with auto-refresh</li>
+              <li>Admin dashboard — stats, orders &amp; menu management</li>
+            </ul>
+            <div class="chips"><span>MySQL</span><span>Node.js + Express</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>REST API</span></div>
+            <div class="project-links">
+              <a class="btn btn-primary btn-sm" href="https://github.com/ramcharanlugalapu81/Dinedirect" target="_blank" rel="noopener">View Code →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="more-projects reveal">
+        <p>More experiments, ML notebooks and prototypes live on my profile.</p>
+        <a class="btn btn-ghost" href="https://github.com/ramcharanlugalapu81" target="_blank" rel="noopener">Explore all repos on GitHub →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION & ACHIEVEMENTS ================= -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">04 // EDUCATION &amp; ACHIEVEMENTS</p>
+        <h2>The timeline of<br><span class="accent">milestones</span></h2>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item reveal">
+          <span class="tl-dot"></span>
+          <p class="tl-when">2024 — Present</p>
+          <h3>B.Tech, Computer Science &amp; Engineering</h3>
+          <p>SRM Institute of Science and Technology</p>
+          <span class="tl-chip">CGPA 8.80</span>
+        </article>
+        <article class="tl-item reveal">
+          <span class="tl-dot"></span>
+          <p class="tl-when">2022 — 2024</p>
+          <h3>Intermediate — MPC</h3>
+          <p>Sri Chaitanya Junior College, Vijayawada</p>
+          <span class="tl-chip gold">94.1%</span>
+        </article>
+      </div>
+
+      <h3 class="sub-title reveal">Certifications &amp; Achievements</h3>
+      <div class="cert-grid">
+        <article class="cert-card reveal">
+          <span class="cert-badge gold-badge">★ Certificate of Appreciation</span>
+          <h4>OSSOME HACKS 3.0</h4>
+          <p class="cert-org">GitHub Community SRM · SRM Institute of Science &amp; Technology</p>
+          <p>Recognised for enthusiastic participation in the 24-hour hackathon held on <strong>3rd–4th April 2026</strong> — where WillGuard was built and shipped.</p>
+          <div class="cert-meta"><span>24 Hours</span><span>Apr 2026</span><span>SRM IST</span></div>
+        </article>
+
+        <article class="cert-card reveal">
+          <span class="cert-badge red-badge">ELITE · NPTEL</span>
+          <h4>Introduction to Machine Learning</h4>
+          <p class="cert-org">IIT Madras · SWAYAM · Jul–Oct 2026 (12-week course)</p>
+          <p>Consolidated score <strong>62%</strong> — Online Assignments <strong>22.97/25</strong> · Proctored Exam <strong>38.25/75</strong> · 4 credits recommended · Roll № NPTEL26CS133S570400160</p>
+          <div class="cert-meta"><span>62%</span><span>4 Credits</span><span>IIT Madras</span></div>
+        </article>
+      </div>
+
+      <div class="cert-more reveal">
+        <div><b>TATA</b><span>GenAI-Powered Data Analytics Job Simulation (Forage)</span></div>
+        <div><b>NoviTech</b><span>MERN Stack Development</span></div>
+        <div><b>Udemy</b><span>Python Masterclass · Java Crash Course</span></div>
+        <div><b>NPTEL</b><span>OOP · Java · SQL coursework</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">05 // CONTACT</p>
+        <h2>Let’s build the next<br><span class="accent">branch together</span></h2>
+        <p class="section-sub">Internships, collaborations, or just a good tech conversation — my inbox is open.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-cards">
+          <a class="contact-card reveal" href="https://github.com/ramcharanlugalapu81" target="_blank" rel="noopener">
+            <span class="cc-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5Z"/></svg></span>
+            <span><b>GitHub</b><small>github.com/ramcharanlugalapu81</small></span><span class="cc-arrow">→</span>
+          </a>
+          <a class="contact-card reveal" href="https://www.linkedin.com/in/ram-charan-lugalapu-01381433a/" target="_blank" rel="noopener">
+            <span class="cc-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.22 8.1h4.56V23H.22zM8.34 8.1h4.37v2.04h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7v8.24h-4.55v-7.3c0-1.74-.03-3.99-2.43-3.99-2.44 0-2.81 1.9-2.81 3.86v7.43H8.34z"/></svg></span>
+            <span><b>LinkedIn</b><small>linkedin.com/in/ram-charan-lugalapu</small></span><span class="cc-arrow">→</span>
+          </a>
+          <a class="contact-card reveal" href="mailto:ramcharanlugalapu81@gmail.com">
+            <span class="cc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+            <span><b>Email</b><small>ramcharanlugalapu81@gmail.com</small></span><span class="cc-arrow">→</span>
+          </a>
+          <button class="contact-card reveal" type="button" id="copyEmail">
+            <span class="cc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span>
+            <span><b>Copy my email</b><small>Tap to copy the address above</small></span><span class="cc-arrow">⧉</span>
+          </button>
+          <a class="contact-card reveal" href="tel:+919866654133">
+            <span class="cc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></span>
+            <span><b>Phone</b><small>+91 98666 54133</small></span><span class="cc-arrow">→</span>
+          </a>
+        </div>
+
+        <form class="panel contact-form reveal" id="contactForm">
+          <h3>Send a message</h3>
+          <label>Your name<input name="name" required placeholder="Jane Doe" autocomplete="name"></label>
+          <label>Your email<input name="email" type="email" required placeholder="jane@example.com" autocomplete="email"></label>
+          <label>Message<textarea name="message" rows="4" required placeholder="Hi Ram Charan, I saw your portfolio and…"></textarea></label>
+          <button class="btn btn-primary" type="submit">Send via Email →</button>
+          <p class="form-note">Sent securely to my inbox via the portfolio backend — or email me directly anytime.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-in">
+    <p class="footer-brand"><span class="brand-mark sm">TVA</span> TIME VARIANCE AUTHORITY PRESENTATION COMMISSION</p>
+    <p>© <span id="year"></span> Ram Charan Lugalapu · Built with HTML, CSS &amp; JavaScript</p>
+    <p class="footer-links">
+      <a href="https://github.com/ramcharanlugalapu81" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/ram-charan-lugalapu-01381433a/" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="#home">Back to top ↑</a>
+    </p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
